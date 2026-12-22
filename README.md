@@ -7,7 +7,13 @@
 #
 
 <p align="justify">
-  Sou Renan, estudante de Ciência da Computação e QA com experiência em Qualidade de Software. Trabalho com testes manuais e automação, utilizando Python, Pytest, Playwright, APIs REST, Git e Azure DevOps. Também desenvolvo projetos para aprimorar minhas habilidades em automação, testes E2E e testes de API.
+  Sou Analista de Qualidade Jr no COE de Testes da TIVIT desde dezembro de 2026. Antes disso, passei cerca de 2 anos na Legal Control, onde entrei como estagiário de QA e saí como Analista de QA Júnior.
+</p>
+<p align="justify">
+  Meu dia a dia é transformar requisitos e critérios de aceitação em casos de teste, executar testes funcionais, regressivos e exploratórios e acompanhar cada bug até a correção ser validada. Também trabalho com testes de API no Postman, SQL para validação de dados e Azure DevOps. Na automação, uso Playwright e Pytest rodando em pipeline de CI/CD.
+</p>
+<p align="justify">
+  Sou formado em Ciência da Computação pela UNIFENAS (colação de grau em fevereiro de 2027). Estou estudando para a certificação CTFL (ISTQB) e gosto de usar IA para ganhar tempo nas atividades de qualidade.
 </p>
 
 #
